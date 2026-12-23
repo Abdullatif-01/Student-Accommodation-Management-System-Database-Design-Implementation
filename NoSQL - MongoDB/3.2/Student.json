@@ -1,0 +1,95 @@
+[{
+  "_id": {
+    "$oid": "6af9d874f4b5c55d08e6e9b5"
+  },
+  "Student_ID": 1,
+  "Advisor_id": 1,
+  "first_name": "Abdullatif",
+  "last_name": "Traisi",
+  "street": "Al Sadd Street",
+  "city": "Doha",
+  "postcode": "12345",
+  "gender": "M",
+  "category": "Undergraduate",
+  "nationality": "Qatari",
+  "special_needs": null,
+  "comments": null,
+  "current_status": "placed",
+  "program": "Cyber Security"
+},
+{
+  "_id": {
+    "$oid": "6af9d874f4b5c55d08e6e9b6"
+  },
+  "Student_ID": 2,
+  "Advisor_id": 2,
+  "first_name": "Mariam",
+  "last_name": "Hassan",
+  "street": "Al Waab Street",
+  "city": "Doha",
+  "postcode": "23456",
+  "gender": "F",
+  "category": "Undergraduate",
+  "nationality": "Jordanian",
+  "special_needs": null,
+  "comments": "Prefers a quiet room",
+  "current_status": "placed",
+  "program": "Business Management"
+},
+{
+  "_id": {
+    "$oid": "6af9d874f4b5c55d08e6e9b7"
+  },
+  "Student_ID": 3,
+  "Advisor_id": 3,
+  "first_name": "John",
+  "last_name": "Smith",
+  "street": "West Bay Street",
+  "city": "Doha",
+  "postcode": "34567",
+  "gender": "M",
+  "category": "Postgraduate",
+  "nationality": "British",
+  "special_needs": null,
+  "comments": null,
+  "current_status": "waiting",
+  "program": "Engineering Management"
+},
+{
+  "_id": {
+    "$oid": "6af9d874f4b5c55d08e6e9b8"
+  },
+  "Student_ID": 4,
+  "Advisor_id": 4,
+  "first_name": "Aisha",
+  "last_name": "Mohammed",
+  "street": null,
+  "city": "Doha",
+  "postcode": "45678",
+  "gender": "F",
+  "category": "Undergraduate",
+  "nationality": "Sudanese",
+  "special_needs": "Wheelchair access required",
+  "comments": null,
+  "current_status": "waiting",
+  "program": "Information Technology"
+},
+{
+  "_id": {
+    "$oid": "6af9d874f4b5c55d08e6e9b9"
+  },
+  "Student_ID": 5,
+  "Advisor_id": 5,
+  "first_name": "Carlos",
+  "last_name": "Rodriguez",
+  "street": "Old Airport Road",
+  "city": "Doha",
+  "postcode": "56789",
+  "gender": "M",
+  "category": "Postgraduate",
+  "nationality": "Spanish",
+  "special_needs": null,
+  "comments": null,
+  "current_status": "placed",
+  "program": "Data Science"
+}]

@@ -1,0 +1,163 @@
+[{
+  "_id": {
+    "$oid": "6af9da61f4b5c55d08e6e9cb"
+  },
+  "Lease_number": 5001,
+  "Student_ID": 1,
+  "Place_number": 1001,
+  "academic_year": "2026-2027",
+  "duration_semesters": 3,
+  "entry_date": "2026-09-01",
+  "due_date": "2027-05-31",
+  "Invoice": [
+    {
+      "invoice_number": 9001,
+      "semester": "Fall 2026",
+      "amount_due": 7500,
+      "due_date": "2026-09-15",
+      "Payment": [
+        {
+          "Payment_ID": 1,
+          "payment_date": "2026-09-10",
+          "method_of_payment": "Visa"
+        },
+        {
+          "Payment_ID": 5,
+          "payment_date": null,
+          "method_of_payment": null
+        }
+      ],
+      "Invoice_Reminder": []
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af9da61f4b5c55d08e6e9cc"
+  },
+  "Lease_number": 5002,
+  "Student_ID": 2,
+  "Place_number": 1003,
+  "academic_year": "2026-2027",
+  "duration_semesters": 2,
+  "entry_date": "2026-09-01",
+  "due_date": "2027-01-31",
+  "Invoice": [
+    {
+      "invoice_number": 9002,
+      "semester": "Fall 2026",
+      "amount_due": 8100,
+      "due_date": "2026-09-15",
+      "Payment": [],
+      "Invoice_Reminder": [
+        {
+          "reminder_number": 1,
+          "sent_date": "2026-09-20"
+        },
+        {
+          "reminder_number": 3,
+          "sent_date": "2026-09-30"
+        }
+      ]
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af9da61f4b5c55d08e6e9cd"
+  },
+  "Lease_number": 5003,
+  "Student_ID": 5,
+  "Place_number": 1004,
+  "academic_year": "2026-2027",
+  "duration_semesters": 1,
+  "entry_date": "2026-09-01",
+  "due_date": "2026-12-31",
+  "Invoice": [
+    {
+      "invoice_number": 9003,
+      "semester": "Fall 2026",
+      "amount_due": 7200,
+      "due_date": "2026-09-15",
+      "Payment": [
+        {
+          "Payment_ID": 2,
+          "payment_date": "2026-09-25",
+          "method_of_payment": "Cash"
+        }
+      ],
+      "Invoice_Reminder": [
+        {
+          "reminder_number": 2,
+          "sent_date": "2026-09-22"
+        }
+      ]
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af9da61f4b5c55d08e6e9ce"
+  },
+  "Lease_number": 5004,
+  "Student_ID": 1,
+  "Place_number": 1002,
+  "academic_year": "2027-2028",
+  "duration_semesters": 3,
+  "entry_date": "2027-09-01",
+  "due_date": "2028-05-31",
+  "Invoice": [
+    {
+      "invoice_number": 9004,
+      "semester": "Fall 2027",
+      "amount_due": 7500,
+      "due_date": "2027-09-15",
+      "Payment": [
+        {
+          "Payment_ID": 3,
+          "payment_date": "2027-09-10",
+          "method_of_payment": "Bank Transfer"
+        }
+      ],
+      "Invoice_Reminder": [
+        {
+          "reminder_number": 4,
+          "sent_date": "2027-09-20"
+        }
+      ]
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af9da61f4b5c55d08e6e9cf"
+  },
+  "Lease_number": 5005,
+  "Student_ID": 2,
+  "Place_number": 1005,
+  "academic_year": "2027-2028",
+  "duration_semesters": 2,
+  "entry_date": "2027-09-01",
+  "due_date": "2028-01-31",
+  "Invoice": [
+    {
+      "invoice_number": 9005,
+      "semester": "Fall 2027",
+      "amount_due": 8400,
+      "due_date": "2027-09-15",
+      "Payment": [
+        {
+          "Payment_ID": 4,
+          "payment_date": "2027-09-18",
+          "method_of_payment": "Visa"
+        }
+      ],
+      "Invoice_Reminder": [
+        {
+          "reminder_number": 5,
+          "sent_date": "2027-09-25"
+        }
+      ]
+    }
+  ]
+}]

@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "6af9d87df4b5c55d08e6e9bc"
+  },
+  "Place_number": 1001,
+  "Hall_ID": 1,
+  "Flat_number": 101,
+  "room_number": 101,
+  "monthly_rent_rate": 2500
+},
+{
+  "_id": {
+    "$oid": "6af9d87df4b5c55d08e6e9bd"
+  },
+  "Place_number": 1002,
+  "Hall_ID": 1,
+  "Flat_number": 101,
+  "room_number": 102,
+  "monthly_rent_rate": 2500
+},
+{
+  "_id": {
+    "$oid": "6af9d87df4b5c55d08e6e9be"
+  },
+  "Place_number": 1003,
+  "Hall_ID": 2,
+  "Flat_number": 102,
+  "room_number": 201,
+  "monthly_rent_rate": 2700
+},
+{
+  "_id": {
+    "$oid": "6af9d87df4b5c55d08e6e9bf"
+  },
+  "Place_number": 1004,
+  "Hall_ID": 3,
+  "Flat_number": 103,
+  "room_number": 301,
+  "monthly_rent_rate": 2400
+},
+{
+  "_id": {
+    "$oid": "6af9d87df4b5c55d08e6e9c0"
+  },
+  "Place_number": 1005,
+  "Hall_ID": 4,
+  "Flat_number": 104,
+  "room_number": 401,
+  "monthly_rent_rate": 2800
+},
+{
+  "_id": {
+    "$oid": "6af9d87df4b5c55d08e6e9c1"
+  },
+  "Place_number": 1006,
+  "Hall_ID": 5,
+  "Flat_number": 105,
+  "room_number": 501,
+  "monthly_rent_rate": 2600
+}]

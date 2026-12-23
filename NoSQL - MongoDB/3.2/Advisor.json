@@ -1,0 +1,55 @@
+[{
+  "_id": {
+    "$oid": "6af9c2259522753c9c950347"
+  },
+  "Advisor_id": 5,
+  "full_name": "Dr. Omar Yusuf",
+  "position": "Lecturer",
+  "department_name": "Information Technology",
+  "internal_telephone_number": "44123405",
+  "room_number": null
+},
+{
+  "_id": {
+    "$oid": "6af9c2259522753c9c950344"
+  },
+  "Advisor_id": 2,
+  "full_name": "Dr. Sara Hassan",
+  "position": "Lecturer",
+  "department_name": "Business Studies",
+  "internal_telephone_number": "44123402",
+  "room_number": "B2-102"
+},
+{
+  "_id": {
+    "$oid": "6af9c2259522753c9c950346"
+  },
+  "Advisor_id": 4,
+  "full_name": "Dr. Fatima Ali",
+  "position": "Senior Lecturer",
+  "department_name": "Foundation Studies",
+  "internal_telephone_number": "44123404",
+  "room_number": "C1-205"
+},
+{
+  "_id": {
+    "$oid": "6af9c2259522753c9c950345"
+  },
+  "Advisor_id": 3,
+  "full_name": "Dr. Khalid Mohammed",
+  "position": "Assistant Professor",
+  "department_name": "Engineering",
+  "internal_telephone_number": "44123403",
+  "room_number": null
+},
+{
+  "_id": {
+    "$oid": "6af9c2259522753c9c950343"
+  },
+  "Advisor_id": 1,
+  "full_name": "Dr. Ahmed Al Mansoori",
+  "position": "Senior Lecturer",
+  "department_name": "Computing and Information Technology",
+  "internal_telephone_number": "44123401",
+  "room_number": "B2-101"
+}]

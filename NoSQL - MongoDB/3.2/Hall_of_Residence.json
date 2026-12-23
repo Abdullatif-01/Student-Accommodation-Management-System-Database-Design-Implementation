@@ -1,0 +1,81 @@
+[{
+  "_id": {
+    "$oid": "6af9d7e5f4b5c55d08e6e994"
+  },
+  "Hall_ID": 1,
+  "name": "Al Bidda Hall",
+  "category": "M",
+  "address": "Al Bidda, Doha",
+  "telephpne_number": "44110001",
+  "Hall_Staff": [
+    {
+      "staff_number": 1
+    },
+    {
+      "staff_number": 3
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af9d7e5f4b5c55d08e6e995"
+  },
+  "Hall_ID": 2,
+  "name": "Al Rayyan Hall",
+  "category": "F",
+  "address": "Al Rayyan, Doha",
+  "telephpne_number": "44110002",
+  "Hall_Staff": [
+    {
+      "staff_number": 2
+    },
+    {
+      "staff_number": 4
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af9d7e5f4b5c55d08e6e996"
+  },
+  "Hall_ID": 3,
+  "name": "Al Sadd Hall",
+  "category": "M",
+  "address": "Al Sadd, Doha",
+  "telephpne_number": "44110003",
+  "Hall_Staff": [
+    {
+      "staff_number": 3
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af9d7e5f4b5c55d08e6e997"
+  },
+  "Hall_ID": 4,
+  "name": "Lusail Hall",
+  "category": "F",
+  "address": "Lusail, Doha",
+  "telephpne_number": "44110004",
+  "Hall_Staff": [
+    {
+      "staff_number": 4
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af9d7e5f4b5c55d08e6e998"
+  },
+  "Hall_ID": 5,
+  "name": "West Bay Hall",
+  "category": "M",
+  "address": "West Bay, Doha",
+  "telephpne_number": null,
+  "Hall_Staff": [
+    {
+      "staff_number": 5
+    }
+  ]
+}]

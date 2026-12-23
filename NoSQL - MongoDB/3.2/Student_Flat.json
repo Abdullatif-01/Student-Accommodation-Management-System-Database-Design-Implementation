@@ -1,0 +1,90 @@
+[{
+  "_id": {
+    "$oid": "6af9d563f4b5c55d08e6e982"
+  },
+  "Flat_number": 101,
+  "category": "M",
+  "address": "Al Sadd, Doha",
+  "number_of_bedrooms": 3,
+  "inspection": [
+    {
+      "inspection_ID": 1,
+      "staff_number": 1,
+      "inspection_date": "2026-09-10",
+      "satisfactory_condition": "Y",
+      "additional_comments": null
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af9d563f4b5c55d08e6e983"
+  },
+  "Flat_number": 102,
+  "category": "F",
+  "address": "Al Waab, Doha",
+  "number_of_bedrooms": 4,
+  "inspection": [
+    {
+      "inspection_ID": 2,
+      "staff_number": 2,
+      "inspection_date": "2026-09-12",
+      "satisfactory_condition": "N",
+      "additional_comments": "Kitchen requires cleaning"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af9d563f4b5c55d08e6e984"
+  },
+  "Flat_number": 103,
+  "category": "M",
+  "address": "West Bay, Doha",
+  "number_of_bedrooms": 5,
+  "inspection": [
+    {
+      "inspection_ID": 3,
+      "staff_number": 3,
+      "inspection_date": "2026-09-15",
+      "satisfactory_condition": "Y",
+      "additional_comments": "Property is well maintained"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af9d563f4b5c55d08e6e985"
+  },
+  "Flat_number": 104,
+  "category": "F",
+  "address": "Lusail, Doha",
+  "number_of_bedrooms": 3,
+  "inspection": [
+    {
+      "inspection_ID": 4,
+      "staff_number": 4,
+      "inspection_date": "2026-09-18",
+      "satisfactory_condition": "N",
+      "additional_comments": "Damaged furniture needs replacement"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af9d563f4b5c55d08e6e986"
+  },
+  "Flat_number": 105,
+  "category": "M",
+  "address": "Al Rayyan, Doha",
+  "number_of_bedrooms": 4,
+  "inspection": [
+    {
+      "inspection_ID": 5,
+      "staff_number": 5,
+      "inspection_date": "2026-09-20",
+      "satisfactory_condition": "Y",
+      "additional_comments": null
+    }
+  ]
+}]
